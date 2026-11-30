@@ -1,0 +1,95 @@
+/*Variables de color para asignar colores mas rapido*/
+:root{
+    --primario: #EDBECA
+    --secundario: #CB7087
+    --fondo:    #F8BED7
+    --texto:    #1C2541
+}
+/*Selector universal*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:  border-box;
+    font-family: font-family "Unkempt",cursive;
+}
+/*Selector de tipo - selecciona las etiquetas html*/
+header{
+    display: flex;
+    text-align: center;
+    color: var(--texto);
+    box-sizing: border-box;
+    box-shadow: 0 4px 15px var(--primario);
+
+}
+body{
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+
+
+nav{
+    background-color: linear-gradient(135deg, #EDBECA, #FFE7F0);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: end;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--secundario);
+    margin-bottom: 30px;
+}
+
+
+/*Aelector de clase: selecciona elementos html en grupo*/
+.nav-enlace{
+    color: var(--texto);
+    text-decoration:  none;
+    margin-left:  20px;
+    font-weight: 400;
+    padding: 8px 16px;
+    font-size: 20px;
+}
+
+.nav-enlace:hover{
+    color: var(--secundario);
+}
+
+.contenedor-principal{
+    display: flex;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.parrafo{
+    background-color: var(--primario);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px var(--secundario);
+    min-height: 5px solid #C092AD;
+}
+
+
+/*Selector de id*/
+#contenodor-aside{
+    background-color: var(--primario);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 20px var(--secundario);
+    min-height: 5px solid #CB7087;
+}
+
+#pie-imagen{
+    color: var(--texto);
+    font-size: 1rem;
+    text-align: center;
+}
+
+footer{
+    margin-top: 40px;
+    padding: 30px;
+    background: linear-gradient(180px,var(--fondo),var(--secundario));
+    color: var(--texto);
+    text-align: center;
+
+}
